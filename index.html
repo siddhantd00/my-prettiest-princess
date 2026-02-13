@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="wrap">
+
+    <header class="top">
+      <img class="top__badge" src="images/website.png" alt="Website badge" />
+      <h1>hi love</h1>
+      <p class="subtitle">
+        I made you this tiny lil website to ask you a very important question
+      </p>
+    </header>
+
+    <!-- Collages first -->
+    <section class="collage">
+      <img src="images/c1.png" alt="collage 1" />
+      <img src="images/c2.png" alt="collage 2" />
+      <img src="images/c3.png" alt="collage 3" />
+      <img src="images/c4.png" alt="collage 4" />
+    </section>
+
+    <!-- Cat gif -->
+    <section class="gif-card">
+      <img class="gif" src="images/cat.gif" alt="Cute cat gif" />
+    </section>
+
+    <!-- Question -->
+    <section class="card">
+      <h2 class="question">Will you be my Valentine?</h2>
+
+      <div class="btn-row">
+        <button class="btn yes" id="yesBtn">Yes</button>
+        <button class="btn no" id="noBtn">No</button>
+      </div>
+
+      <div class="result" id="result" hidden></div>
+    </section>
+
+    <footer class="footer">
+      <span>made with love</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
